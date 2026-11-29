@@ -1,8 +1,17 @@
 {
   "$declared": {
-    "nixpkgs": "gh:nixos/nixpkgs/nixos-unstable",
-    "devfmt": "gh:red-oxide/devfmt",
-    "tack": "gh:manic-systems/tack"
+    "devfmt": "github:red-oxide/devfmt",
+    "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
+    "tack": "github:manic-systems/tack"
+  },
+  "devfmt": {
+    "type": "github",
+    "owner": "red-oxide",
+    "repo": "devfmt",
+    "rev": "c277ae1431e7ad2e8c8f86d26f159f29fb5d15c3",
+    "narHash": "sha256-MO4J3ESqRjjFD2FQKLTFaDAB+Gcn2oot9hNQmGQ8Wv0=",
+    "lastModified": 1795936211,
+    "public": true
   },
   "nixpkgs": {
     "type": "github",
@@ -13,22 +22,13 @@
     "lastModified": 1795761588,
     "public": true
   },
-  "devfmt": {
-    "type": "github",
-    "owner": "red-oxide",
-    "repo": "devfmt",
-    "rev": "664022d4a28d7d76908bdf260917b07562a014e6",
-    "narHash": "sha256-Et7veXW2GzMahrjEmwdfOUfJSmifFZ1wS9sMXoPR384=",
-    "lastModified": 1795867951,
-    "public": true
-  },
   "tack": {
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "673997981720feebb3870645932b6cfe6657db9f",
-    "narHash": "sha256-iRVnAKvQh5vC76QppovlxTklJf98EA+GYEY91loasy4=",
-    "lastModified": 1795748364,
+    "rev": "056d382c19034d8f17035036da280d33b684319a",
+    "narHash": "sha256-/vlKLlNee7ZIw95mWvyNkEI7vtgykACFGlujcIGhn6o=",
+    "lastModified": 1795937355,
     "public": true
   }
 }
