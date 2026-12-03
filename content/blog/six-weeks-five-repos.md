@@ -38,7 +38,7 @@ living in a preferences dialog.
 
 ## base24-themes: one palette, many formats
 
-[base24-themes](https://red-oxide.org/projects/base24-themes/) started life as a
+[base24-themes](https://red-oxide.org/projects/twinight/) started life as a
 YAML color scheme and is now a small Nix library. Themes are plain Nix files.
 They're validated for missing or malformed colors, and converters turn them into
 YAML, JSON, SCSS, QML, and SVG previews. A single module for NixOS and Home

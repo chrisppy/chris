@@ -6,5 +6,5 @@ template = "section.html"
 +++
 
 Personal projects and experiments. My open-source projects (pressbox and its
-apps, birdland, base24-themes and devfmt) now live at
+apps, birdland, twinight and devfmt) now live at
 [red-oxide.org](https://red-oxide.org/projects/).
