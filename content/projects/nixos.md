@@ -11,7 +11,7 @@ remote_md = [{ url = "https://raw.githubusercontent.com/chrisppy/nixos/master/RE
 +++
 
 This flake is where my other projects get used day to day:
-[base24-themes](https://red-oxide.org/projects/base24-themes/),
+[twinight](https://red-oxide.org/projects/twinight/),
 [birdland](https://red-oxide.org/projects/birdland/),
 [devfmt](https://red-oxide.org/projects/devfmt/),
 [freecad-flake](/projects/freecad-flake/), and
