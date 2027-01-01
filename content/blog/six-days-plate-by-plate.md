@@ -1,7 +1,7 @@
 +++
 title = "Six Days: Plate by Plate, Seven Themes and a Harder Homelab"
 date = 2027-01-01
-description = "A new food tracker that an AI assistant can log to, seven baseball themes for twinight and a theme for every site, linedrive fixes, arm-flake archived, a New Year's Day spent hardening ridgeline, and a first look at doubleheader."
+description = "A new food tracker that an AI assistant can log to, seven baseball themes for twinight and a theme for every site, linedrive fixes, arm-flake archived, a New Year's Day spent hardening ridgeline, and a first look at an audiobook and ebook server."
 
 [taxonomies]
 tags = ["nix", "nixos", "open-source", "rust", "swift", "self-hosted", "security"]
@@ -118,11 +118,11 @@ NixOS config, and to making it fail less and expose less.
 - The kernel keeps its addresses and log to root, BPF needs root, and hosts
   ignore redirects that could reroute their traffic.
 
-## Next: doubleheader
+## Next: an audiobook and ebook server
 
-The next new repo is already under way. doubleheader is a Rust server for
-audiobooks and ebooks, named for two games on one ticket, and it will replace
-Audiobookshelf on sideling. The goal is to treat a book's audiobook and ebook as
+The next new repo is already under way: a Rust server for audiobooks and
+ebooks, which will replace Audiobookshelf on sideling. For now it's called
+doubleheader, for two games on one ticket, though the name may not stick. The goal is to treat a book's audiobook and ebook as
 one book: progress syncs across devices, and you can stop listening in the car
 and pick up the text at the same place. It will import my Audiobookshelf library
 and listening progress, and like pressbox it has a clean API for apps of my own
