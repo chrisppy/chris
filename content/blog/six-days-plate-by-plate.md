@@ -121,8 +121,8 @@ NixOS config, and to making it fail less and expose less.
 ## Next: an audiobook and ebook server
 
 The next new repo is already under way: a Rust server for audiobooks and
-ebooks, which will replace Audiobookshelf on sideling. For now it's called
-doubleheader, for two games on one ticket, though the name may not stick. The goal is to treat a book's audiobook and ebook as
+ebooks, which will replace Audiobookshelf on sideling. It's called
+play-by-play, for the announcer who tells you the whole game as it happens. The goal is to treat a book's audiobook and ebook as
 one book: progress syncs across devices, and you can stop listening in the car
 and pick up the text at the same place. It will import my Audiobookshelf library
 and listening progress, and like pressbox it has a clean API for apps of my own
