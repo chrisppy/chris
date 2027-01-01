@@ -39,6 +39,7 @@ not_found_links = [
 ]
 og_image = { path = "avatar-512.jpg", width = 512, height = 512 }
 recent = { section = "blog/_index.md", count = 5, heading = "Recent posts" }
+theme = "scorecard"
 
 [markdown]
 github_alerts = true
