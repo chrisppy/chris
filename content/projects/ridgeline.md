@@ -18,7 +18,7 @@ This flake is where my other projects get used day to day:
 [devfmt](https://red-oxide.org/projects/devfmt/),
 [pressbox](https://red-oxide.org/projects/pressbox/),
 [freecad-flake](/projects/freecad-flake/),
-[arm-flake](/projects/arm-flake/) and
-[constructcraft-flake](/projects/constructcraft-flake/) are all inputs to it.
+[constructcraft-flake](/projects/constructcraft-flake/) and
+[linedrive](https://github.com/red-oxide/linedrive) are all inputs to it.
 
 Source: [github.com/chrisppy/ridgeline](https://github.com/chrisppy/ridgeline)
