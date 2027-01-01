@@ -81,6 +81,7 @@ New Year's Day went to [ridgeline](https://github.com/chrisppy/ridgeline), my
 NixOS config, and to making it fail less and expose less.
 
 **CI across every repo:**
+
 - Every GitHub Action in every repo is pinned to a commit, so a moved tag
   can't change what runs. In ridgeline, Dependabot proposes new versions once
   they're a week old.
@@ -93,6 +94,7 @@ NixOS config, and to making it fail less and expose less.
 - Pull requests only build the hosts they can change.
 
 **Services on sideling:**
+
 - Audiobookshelf and Mealie now run sandboxed, like everything else I host.
 - NFS shares are only open to blueridge. Before, any device on my tailnet could
   write to them, and NFS trusts whatever user ID a client claims.
@@ -103,6 +105,7 @@ NixOS config, and to making it fail less and expose less.
   to another host can't send the server to addresses inside my network.
 
 **systemd:**
+
 - **Boot counting:** every new generation gets three tries to boot. A boot only
   counts once SSH and Tailscale are up. If it doesn't count, systemd-boot goes
   back to the previous generation, so a bad autoupgrade undoes itself.
